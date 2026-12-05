@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/KCFindstr/hagemi-busybar.git
-    commit_sha: 315844466c875413fbf4eec351018d2b9661e2fd
+    commit_sha: 9a41573a51a6380f59a3afc880c7b084aa2cdbec
 category: art
 short_description: Animated pixel-art Gemini-chan (Hagemi) eyes with vivid micro-motion, button reactions, and agent APIs.
 description: |-
