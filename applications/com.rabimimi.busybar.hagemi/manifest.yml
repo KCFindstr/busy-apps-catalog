@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/KCFindstr/hagemi-busybar.git
-    commit_sha: 18d68ec6cef1071339828f8f0b09517d225a53f8
+    commit_sha: c4d069eae98f60fb5a2716c6c6eb45dc62d7ed26
 category: art
 short_description: Animated pixel-art eyes companion with vivid micro-motion, button reactions, and agent APIs.
 description: |-
